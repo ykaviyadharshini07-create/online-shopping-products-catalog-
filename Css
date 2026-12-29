@@ -1,91 +1,35 @@
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
-    font-family: Arial, sans-serif;
     background-color: #fff0f5;
+    font-family: Arial;
     text-align: center;
+    margin: 0;
 }
 
-header {
+h1 {
     background-color: #e75480;
     color: white;
-    padding: 30px;
+    padding: 25px;
 }
 
-header h1 {
-    font-size: 35px;
-}
-
-nav {
-    background-color: #333;
-    padding: 15px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 20px;
-}
-
-.welcome {
-    padding: 40px;
-}
-
-h2 {
-    color: #d63384;
-    margin-bottom: 20px;
-}
-
-.product-container {
+.products {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 20px;
-    padding: 20px;
 }
 
-.product {
-    background-color: white;
+.card {
+    background: white;
     width: 200px;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #ccc;
-}
-
-.product h3 {
-    color: #e75480;
-    margin-bottom: 15px;
-}
-
-.product p {
-    margin-bottom: 15px;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
 }
 
 button {
-    background-color: #e75480;
+    background: #e75480;
     color: white;
+    padding: 10px;
     border: none;
-    padding: 10px 20px;
     border-radius: 5px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #c2185b;
-}
-
-#about {
-    padding: 40px;
-}
-
-footer {
-    background-color: #333;
-    color: white;
-    padding: 20px;
-    margin-top: 20px;
 }
